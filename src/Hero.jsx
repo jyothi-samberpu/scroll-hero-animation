@@ -12,6 +12,7 @@ export default function Hero() {
   const mountainsRef = useRef(null);
   const treesRef = useRef(null);
   const roadLinesRef = useRef(null);
+  const headlineRef = useRef(null);
 
   useEffect(() => {
     // INITIAL LOAD ANIMATIONS
