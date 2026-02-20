@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/scroll-hero-animation/static/css/main.d2ac1dc7.css",
+    "main.js": "/scroll-hero-animation/static/js/main.9fdff644.js",
+    "static/js/453.50068bba.chunk.js": "/scroll-hero-animation/static/js/453.50068bba.chunk.js",
+    "index.html": "/scroll-hero-animation/index.html",
+    "main.d2ac1dc7.css.map": "/scroll-hero-animation/static/css/main.d2ac1dc7.css.map",
+    "main.9fdff644.js.map": "/scroll-hero-animation/static/js/main.9fdff644.js.map",
+    "453.50068bba.chunk.js.map": "/scroll-hero-animation/static/js/453.50068bba.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d2ac1dc7.css",
+    "static/js/main.9fdff644.js"
+  ]
+}
